@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #fcafe0;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #120d0d;
+}
+
+
+
+#quote-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  border: 1px solid #deec0d;
+  padding: 15px;
+  border-radius: 8px;
+  width: 300px;
+  background-color: rgb(136, 245, 122);
+  text-align: left;
+}
+
+.card p.quote-text {
+  font-style: Arial;
+  margin-bottom: 10px;
+}
+
+.card p.author-text {
+  font-weight: bold;
+  color: #c40d0d;
+  margin: 0;
+}
